@@ -3,62 +3,140 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#07110b">
-<title>CubePM | Minecraft Plugin Marketplace</title>
+<meta name="theme-color" content="#060d09">
+<title>CubePM — Marketplace for PocketMine</title>
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-<div id="loader">
-  <div class="loader-cube"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-  <h1>CUBE<span>PM</span></h1>
-  <p>در حال آماده‌سازی دنیای پلاگین‌ها...</p>
-  <div class="load-track"><div id="load-progress"></div></div>
-  <small id="load-number">0%</small>
+
+<div class="loader" id="loader">
+  <div class="loader-scene">
+    <div class="loader-cube">
+      <span></span><span></span><span></span>
+      <span></span><span></span><span></span>
+    </div>
+    <div class="loader-ring"></div>
+  </div>
+  <div class="loader-brand">CUBE<span>PM</span></div>
+  <div class="loader-sub">THE ULTIMATE PLUGIN MARKETPLACE</div>
+  <div class="loader-bar"><span id="progress"></span></div>
+  <div class="loader-percent" id="percent">0%</div>
 </div>
 
-<header>
-  <a class="brand" href="#">CUBE<span>PM</span></a>
-  <nav><a href="#home">خانه</a><a href="#plugins">پلاگین‌ها</a><a href="#developers">توسعه‌دهندگان</a></nav>
-  <a class="login" href="#account">ورود / ثبت‌نام</a>
+<div class="ambient ambient-one"></div>
+<div class="ambient ambient-two"></div>
+
+<header class="header">
+  <a class="logo" href="#"><span class="logo-icon">⬡</span> CUBE<span>PM</span></a>
+  <nav class="nav">
+    <a class="active" href="#home">خانه</a>
+    <a href="#market">بازار پلاگین‌ها</a>
+    <a href="#categories">دسته‌بندی‌ها</a>
+    <a href="#developers">توسعه‌دهندگان</a>
+  </nav>
+  <div class="header-actions">
+    <button class="icon-btn" aria-label="جستجو" onclick="document.getElementById('search').focus()">⌕</button>
+    <a href="#account" class="login-btn">ورود به حساب <span>↗</span></a>
+  </div>
 </header>
 
 <main>
 <section class="hero" id="home">
-  <div class="hero-glow"></div>
+  <div class="hero-grid"></div>
   <div class="hero-content">
-    <span class="tag">THE POCKETMINE MARKETPLACE</span>
-    <h1>دنیای پلاگین‌های<br><span>ماینکرفت</span></h1>
-    <p>پلاگین‌های موردنیازت را پیدا کن، منتشر کن و دنیای سرورت را ارتقا بده.</p>
-    <div class="hero-actions">
-      <a class="primary" href="#plugins">مشاهده پلاگین‌ها</a>
-      <a class="secondary" href="#developers">شروع توسعه‌دهندگی</a>
+    <div class="eyebrow"><span class="pulse"></span> خانه جدید توسعه‌دهندگان PocketMine</div>
+    <h1>قدرت سرورت را<br>با <span>پلاگین‌ها</span><br>متفاوت کن.</h1>
+    <p class="hero-desc">به دنیای پلاگین‌های PocketMine-MP خوش آمدی. کشف کن، دانلود کن و ساخته‌های خودت را با جامعه ماینکرفت به اشتراک بگذار.</p>
+    <div class="hero-buttons">
+      <a href="#market" class="btn-primary">کاوش در بازار <span>←</span></a>
+      <a href="#developers" class="btn-outline">برای توسعه‌دهندگان</a>
+    </div>
+    <div class="hero-trust">
+      <div class="trust-icon">✓</div>
+      <span>خانه‌ای برای سازندگان و بازیکنان PocketMine</span>
     </div>
   </div>
-  <div class="hero-cube"><div class="big-cube"></div></div>
+
+  <div class="hero-visual">
+    <div class="visual-orbit orbit-a"></div>
+    <div class="visual-orbit orbit-b"></div>
+    <div class="hero-cube">
+      <div class="cube-face front">C</div>
+      <div class="cube-face back"></div>
+      <div class="cube-face right"></div>
+      <div class="cube-face left"></div>
+      <div class="cube-face top"></div>
+      <div class="cube-face bottom"></div>
+    </div>
+    <div class="float-card card-top"><span class="float-icon">✦</span><div><b>Plugin Store</b><small>Explore something new</small></div></div>
+    <div class="float-card card-bottom"><span class="verified">✓</span><div><b>Verified Creators</b><small>Made by developers</small></div></div>
+    <div class="visual-caption">BUILD. SHARE. CREATE.</div>
+  </div>
+  <div class="hero-bottom"><span>01 / EXPLORE THE MARKETPLACE</span><span class="scroll-line"></span><span>SCROLL TO DISCOVER</span></div>
 </section>
 
-<section class="plugins" id="plugins">
-  <div class="section-head">
-    <div><span class="tag">EXPLORE</span><h2>بازار پلاگین‌ها</h2></div>
-    <span class="soon">به‌زودی</span>
+<section class="stats">
+  <div><strong>∞</strong><span>امکانات نامحدود</span></div>
+  <div><strong>PMMP</strong><span>تمرکز روی PocketMine</span></div>
+  <div><strong>24/7</strong><span>دسترسی به بازار</span></div>
+  <div><strong>OPEN</strong><span>برای همه توسعه‌دهندگان</span></div>
+</section>
+
+<section class="section categories" id="categories">
+  <div class="section-heading">
+    <div><div class="section-tag">DISCOVER YOUR NEXT PLUGIN</div><h2>دسته‌بندی‌ها</h2><p>چیزی که برای سرورت نیاز داری، اینجاست.</p></div>
+    <a href="#market" class="text-link">مشاهده بازار <span>←</span></a>
   </div>
-  <div class="search"><span>⌕</span><input placeholder="جستجوی پلاگین..." disabled></div>
-  <div class="empty">
-    <div class="empty-icon">⬡</div>
-    <h3>بازار در حال آماده‌سازی است</h3>
-    <p>به‌زودی توسعه‌دهندگان می‌توانند پلاگین‌های خود را اینجا منتشر کنند.</p>
+  <div class="category-grid">
+    <a href="#market" class="category-card"><div class="category-symbol">⚙</div><h3>مدیریتی</h3><span>ابزارهای مدیریت سرور</span><b>01</b></a>
+    <a href="#market" class="category-card"><div class="category-symbol">⚔</div><h3>مینی‌گیم</h3><span>تجربه‌های سرگرم‌کننده</span><b>02</b></a>
+    <a href="#market" class="category-card"><div class="category-symbol">◈</div><h3>اقتصادی</h3><span>سیستم‌های اقتصاد و تجارت</span><b>03</b></a>
+    <a href="#market" class="category-card"><div class="category-symbol">⬡</div><h3>امنیتی</h3><span>محافظت از سرور</span><b>04</b></a>
+    <a href="#market" class="category-card"><div class="category-symbol">✧</div><h3>ابزارها</h3><span>امکانات کاربردی</span><b>05</b></a>
+    <a href="#market" class="category-card"><div class="category-symbol">▣</div><h3>رابط کاربری</h3><span>ظاهر و تجربه بهتر</span><b>06</b></a>
   </div>
 </section>
 
-<section class="developer" id="developers">
-  <span class="tag">FOR DEVELOPERS</span>
-  <h2>پلاگینت را به دنیا معرفی کن</h2>
-  <p>پلاگین رایگان یا پولی خودت را منتشر کن و صفحه اختصاصی توسعه‌دهندگی داشته باش.</p>
-  <a class="primary" href="#account">به‌زودی در CubePM</a>
+<section class="section market" id="market">
+  <div class="section-heading">
+    <div><div class="section-tag">THE PLUGIN COLLECTION</div><h2>ویترین پلاگین‌ها</h2><p>پروژه‌های منتخب جامعه CubePM</p></div>
+    <span class="market-status"><i></i> بازار در حال راه‌اندازی</span>
+  </div>
+  <div class="market-tools">
+    <div class="search-box"><span>⌕</span><input id="search" type="search" placeholder="نام پلاگین یا توسعه‌دهنده را جستجو کن..."></div>
+    <div class="filters">
+      <button class="filter active" data-filter="all">همه</button>
+      <button class="filter" data-filter="free">رایگان</button>
+      <button class="filter" data-filter="paid">پولی</button>
+    </div>
+  </div>
+  <div class="plugin-grid" id="plugin-grid">
+    <article class="plugin-card" data-type="free" data-search="essential tools ابزار ضروری">
+      <div class="plugin-cover cover-one"><span class="cover-mark">✦</span><span class="cover-label">UTILITY</span></div>
+      <div class="plugin-info"><div class="plugin-meta"><span>ابزارها</span><span class="free-label">رایگان</span></div><h3>Essential Tools</h3><p>مجموعه‌ای از ابزارهای کاربردی برای سرور شما.</p><div class="plugin-bottom"><span>★ — <small>هنوز امتیازی ندارد</small></span><span class="plugin-arrow">↗</span></div></div>
+    </article>
+    <article class="plugin-card" data-type="paid" data-search="economy system اقتصادی">
+      <div class="plugin-cover cover-two"><span class="cover-mark">◈</span><span class="cover-label">ECONOMY</span></div>
+      <div class="plugin-info"><div class="plugin-meta"><span>اقتصادی</span><span class="paid-label">پولی</span></div><h3>Economy System</h3><p>یک سیستم اقتصادی برای تجربه بهتر بازیکنان.</p><div class="plugin-bottom"><span>★ — <small>هنوز امتیازی ندارد</small></span><span class="plugin-arrow">↗</span></div></div>
+    </article>
+    <article class="plugin-card" data-type="free" data-search="server guard security امنیت">
+      <div class="plugin-cover cover-three"><span class="cover-mark">⬡</span><span class="cover-label">SECURITY</span></div>
+      <div class="plugin-info"><div class="plugin-meta"><span>امنیتی</span><span class="free-label">رایگان</span></div><h3>Server Guard</h3><p>ابزارهای حفاظتی و مدیریتی برای سرور.</p><div class="plugin-bottom"><span>★ — <small>هنوز امتیازی ندارد</small></span><span class="plugin-arrow">↗</span></div></div>
+    </article>
+  </div>
+  <div class="demo-note">این کارت‌ها نمونه نمایشی هستند؛ پلاگین واقعی هنوز منتشر نشده است.</div>
 </section>
+
+<section class="developer-section" id="developers">
+  <div class="developer-glow"></div>
+  <div class="developer-copy"><div class="section-tag">YOUR WORK. YOUR COMMUNITY.</div><h2>سازنده‌ای؟<br><span>اینجا جای توست.</span></h2><p>پلاگین خودت را منتشر کن، صفحه توسعه‌دهندگی بساز و با جامعه PocketMine ارتباط بگیر.</p><a href="#account" class="btn-primary">به‌زودی در CubePM <span>↗</span></a></div>
+  <div class="developer-art"><div class="dev-symbol">⌘</div><div class="dev-ring"></div><span>CREATE SOMETHING GREAT</span></div>
+</section>
+
+<section class="bottom-cta" id="account"><div><div class="section-tag">CUBEPM COMMUNITY</div><h2>آینده پلاگین‌های PocketMine از اینجا شروع می‌شود.</h2></div><a href="#home" class="btn-outline">بازگشت به بالا ↑</a></section>
 </main>
 
-<footer><a class="brand" href="#">CUBE<span>PM</span></a><p>ساخته‌شده برای جامعه PocketMine-MP</p><small>© 2026 CubePM</small></footer>
+<footer><a class="logo" href="#">⬡ CUBE<span>PM</span></a><p>ساخته‌شده برای جامعه PocketMine-MP</p><span>© 2026 CubePM. All rights reserved.</span></footer>
 <script src="assets/js/app.js"></script>
 </body>
 </html>
